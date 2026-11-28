@@ -5,6 +5,7 @@ import computePXSize from "../helpers/computePXSize";
 import getGridAutoColumns from "../helpers/getGridAutoColumns";
 import getGridAutoRows from "../helpers/getGridAutoRows";
 import getGridTemplateAreas from "../helpers/getGridTemplateAreas";
+import AnimatedText from "./AnimatedText";
 
 const Alert = ({
 	alert,
@@ -134,7 +135,11 @@ const Alert = ({
 						textShadow: "2px 2px 2px #000",
 					}}
 				>
-					{alert.title_template}
+					<AnimatedText
+						text={alert.title_template}
+						animation={alert.title_style.animation}
+						variant={alert.title_style.animation_variant}
+					/>
 				</span>
 
 				<span
@@ -162,7 +167,11 @@ const Alert = ({
 						textShadow: "2px 2px 2px #000",
 					}}
 				>
-					{text}
+					<AnimatedText
+						text={text ?? ""}
+						animation={alert.message_style.animation}
+						variant={alert.message_style.animation_variant}
+					/>
 				</span>
 			</div>
 		</div>

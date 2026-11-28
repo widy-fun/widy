@@ -127,10 +127,26 @@ pub enum AlertVariant {
 #[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub enum TextAnimation {
     No,
+    Bounce,
+    Pulse,
+    Shake,
+    Swing,
+    Wiggle,
+    Float,
+    Jelly,
+    Flip,
+    Spin,
+    Blink,
+    Glow,
+    Rainbow,
+    Heartbeat,
+    Tada,
 }
 #[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub enum TextAnimationVariant {
     AllText,
+    LetterByLetterSameTime,
+    LetterByLetterInTurn,
 }
 
 impl From<Alert> for ActiveModelEx {

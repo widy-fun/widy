@@ -1,5 +1,10 @@
+import { MenuItem, Select } from "@mui/material";
 import type { ActionCreatorWithPayload } from "@reduxjs/toolkit";
-import type { ITextStyle } from "@widy/sdk";
+import {
+	type ITextStyle,
+	TextAnimation,
+	TextAnimationVariant,
+} from "@widy/sdk";
 import { useTranslation } from "react-i18next";
 import { useDispatch } from "react-redux";
 import ColorPicker from "./ColorPicker";
@@ -133,6 +138,42 @@ const TextStyle = ({
 						inputMax={100}
 						adornmentText={"%"}
 					/>
+				</div>
+				<div className={styles.settings}>
+					<div className={styles.label}>
+						<span>{t("text.animation")}:</span>
+					</div>
+					<Select sx={{ width: 150 }} value={textStyle.animation}>
+						{Object.values(TextAnimation).map((animation) => (
+							<MenuItem
+								value={animation}
+								key={animation}
+								onClick={() => {
+									dispatch(setTextStyle({ ...textStyle, animation }));
+								}}
+							>
+								{t(`animation.${animation}`)}
+							</MenuItem>
+						))}
+					</Select>
+				</div>
+				<div className={styles.settings}>
+					<div className={styles.label}>
+						<span>{t("text.animation_variant")}:</span>
+					</div>
+					<Select sx={{ width: 150 }} value={textStyle.animation_variant}>
+						{Object.values(TextAnimationVariant).map((animation_variant) => (
+							<MenuItem
+								value={animation_variant}
+								key={animation_variant}
+								onClick={() => {
+									dispatch(setTextStyle({ ...textStyle, animation_variant }));
+								}}
+							>
+								{t(`animation_variant.${animation_variant}`)}
+							</MenuItem>
+						))}
+					</Select>
 				</div>
 			</div>
 		</div>
