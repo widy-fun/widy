@@ -16,8 +16,12 @@ use model::{
     donate_pay::{EventNotification, EventResult, InnerData, NotificationType, WidgetEvent},
     donation_alerts::{Donation, DonationMessage, DonationMessageData, DonationMessageResult},
     kick::{
-        Event, EventPayload, Gift, KickPub, KickPubData, KickPushMessage, KicksGiftedData,
-        KicksSender, RewardRedeemedData, StreamerIsLiveData, StreamerIsLiveLivestream,
+        Badge, BadgeV2, BannedBy, BannedUser, ChatMessageData, Event, EventPayload,
+        DeletedMessage, Gift, GiftedSubscriptionsData, Identity, KickPub, KickPubData,
+        KickPushMessage, KicksGiftedData, KicksSender, MessageDeletedData, MessageSender,
+        RewardRedeemedData, StreamHostData, StreamerIsLiveData, StreamerIsLiveLivestream,
+        StopStreamBroadcastChanel, StopStreamBroadcastData, StopStreamBroadcastLivestream,
+        SubscriptionData, UserBannedData,
     },
     tribute::{EventData, EventType, TributeEvent},
 };
@@ -82,6 +86,13 @@ enum DonatePlatform {
 enum KickEvent {
     KicksGifted,
     StreamerIsLive,
+    StopStream,
+    ChatMessage,
+    StreamHost,
+    GiftedSubscriptions,
+    Subscription,
+    MessageDeleted,
+    UserBanned,
     RedemptionTts,
 }
 
@@ -335,6 +346,152 @@ fn create_event(kind: &EventKind) -> Result<CliEvent> {
                                 },
                             })?,
                             event: Event::StreamerIsLive,
+                        },
+                    },
+                },
+            }),
+            KickEvent::StopStream => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&StopStreamBroadcastData {
+                                livestream: StopStreamBroadcastLivestream {
+                                    id: rand::random(),
+                                    channel: StopStreamBroadcastChanel {
+                                        id: rand::random(),
+                                        is_banned: false,
+                                    },
+                                },
+                            })?,
+                            event: Event::StopStreamBroadcast,
+                        },
+                    },
+                },
+            }),
+            KickEvent::ChatMessage => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&ChatMessageData {
+                                id: Uuid::new_v4().to_string(),
+                                chatroom_id: rand::random(),
+                                content: mocked_message.clone(),
+                                r#type: "text".to_string(),
+                                created_at: "mocked_created_at".to_string(),
+                                sender: MessageSender {
+                                    id: rand::random(),
+                                    username: mocked_name.clone(),
+                                    slug: mocked_name.clone(),
+                                    identity: Identity {
+                                        color: "mocked_color".to_string(),
+                                        badges: vec![Badge {
+                                            r#type: "subscriber".to_string(),
+                                            text: "Subscriber".to_string(),
+                                            sort_order: 1,
+                                            count: Some(1),
+                                        }],
+                                        badges_v2: vec![BadgeV2 {
+                                            name: "subscriber".to_string(),
+                                            badge_type: "subscriber".to_string(),
+                                            image_url: "mocked_picture".to_string(),
+                                            metadata: None,
+                                            selected: true,
+                                            sort_order: 1,
+                                        }],
+                                    },
+                                },
+                                metadata: None,
+                            })?,
+                            event: Event::ChatMessageEvent,
+                        },
+                    },
+                },
+            }),
+            KickEvent::StreamHost => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&StreamHostData {
+                                chatroom_id: rand::random(),
+                                number_viewers: rand::rng().random_range(1..=10000),
+                                optional_message: Some(mocked_message.clone()),
+                                host_username: mocked_name.clone(),
+                            })?,
+                            event: Event::StreamHostEvent,
+                        },
+                    },
+                },
+            }),
+            KickEvent::GiftedSubscriptions => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&GiftedSubscriptionsData {
+                                chatroom_id: rand::random(),
+                                gifted_usernames: vec![mocked_name.clone()],
+                                gifter_username: "mocked_gifter".to_string(),
+                                gifted_total: rand::rng().random_range(1..=100),
+                                gifter_total: rand::rng().random_range(1..=100),
+                            })?,
+                            event: Event::GiftedSubscriptionsEvent,
+                        },
+                    },
+                },
+            }),
+            KickEvent::Subscription => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&SubscriptionData {
+                                chatroom_id: rand::random(),
+                                username: mocked_name.clone(),
+                                months: rand::rng().random_range(1..=24),
+                            })?,
+                            event: Event::SubscriptionEvent,
+                        },
+                    },
+                },
+            }),
+            KickEvent::MessageDeleted => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&MessageDeletedData {
+                                id: Uuid::new_v4().to_string(),
+                                message: DeletedMessage {
+                                    id: Uuid::new_v4().to_string(),
+                                },
+                                ai_moderated: false,
+                            })?,
+                            event: Event::MessageDeletedEvent,
+                        },
+                    },
+                },
+            }),
+            KickEvent::UserBanned => CliEvent::Kick(KickPushMessage {
+                push: KickPub {
+                    channel: Some("mocked_chanel".to_string()),
+                    r#pub: KickPubData {
+                        data: EventPayload {
+                            data: serde_json::to_string(&UserBannedData {
+                                id: Uuid::new_v4().to_string(),
+                                user: BannedUser {
+                                    id: rand::random(),
+                                    username: mocked_name,
+                                },
+                                banned_by: BannedBy {
+                                    id: rand::random(),
+                                    username: "mocked_moderator".to_string(),
+                                },
+                                permanent: true,
+                            })?,
+                            event: Event::UserBannedEvent,
                         },
                     },
                 },
