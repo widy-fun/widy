@@ -370,7 +370,9 @@
 		"horizontal_alignment": "Горизонтальное выравнивание",
 		"vertical_alignment": "Вертикальное выравнивание",
 		"text_preview": "Это предпросмотр!",
-		"name": "Имя"
+		"name": "Имя",
+		"animation": "Анимация",
+		"animation_variant": "Вариант анимации"
 	},
 	"audio": {
 		"play": "Воспроизвести",
@@ -762,5 +764,27 @@
 		"ChannelUserBanned": "Пользователь канала забанен",
 		"ChannelSubscription": "Подписка на канал",
 		"CommandAuctionAction": "Действие команды аукциона"
+	},
+	"animation": {
+		"No": "Нет",
+		"Bounce": "Подпрыгивание",
+		"Pulse": "Пульсация",
+		"Shake": "Тряска",
+		"Swing": "Покачивание",
+		"Wiggle": "Виляние",
+		"Float": "Парение",
+		"Jelly": "Желе",
+		"Flip": "Переворот",
+		"Spin": "Вращение",
+		"Blink": "Мигание",
+		"Glow": "Свечение",
+		"Rainbow": "Радуга",
+		"Heartbeat": "Сердцебиение",
+		"Tada": "Та-дам"
+	},
+	"animation_variant": {
+		"AllText": "Весь текст",
+		"LetterByLetterSameTime": "Все буквы одновременно",
+		"LetterByLetterInTurn": "По одной букве"
 	}
 }

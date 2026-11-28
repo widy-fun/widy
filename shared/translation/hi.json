@@ -370,7 +370,9 @@
 		"horizontal_alignment": "हॉरिज़ॉन्टल अलाइनमेंट",
 		"vertical_alignment": "वर्टिकल अलाइनमेंट",
 		"text_preview": "यह एक प्रीव्यू है!",
-		"name": "नाम"
+		"name": "नाम",
+		"animation": "एनिमेशन",
+		"animation_variant": "एनिमेशन प्रकार"
 	},
 	"audio": {
 		"play": "प्ले",
@@ -762,5 +764,27 @@
 		"ChannelUserBanned": "चैनल यूज़र बैन",
 		"ChannelSubscription": "चैनल सब्सक्रिप्शन",
 		"CommandAuctionAction": "कमांड ऑक्शन एक्शन"
+	},
+	"animation": {
+		"No": "कोई नहीं",
+		"Bounce": "उछाल",
+		"Pulse": "धड़कन",
+		"Shake": "हिलना",
+		"Swing": "झूलना",
+		"Wiggle": "लचकना",
+		"Float": "तैरना",
+		"Jelly": "जेली",
+		"Flip": "पलटना",
+		"Spin": "घूमना",
+		"Blink": "झपकना",
+		"Glow": "चमकना",
+		"Rainbow": "इंद्रधनुष",
+		"Heartbeat": "दिल की धड़कन",
+		"Tada": "ता-दा!"
+	},
+	"animation_variant": {
+		"AllText": "पूरा टेक्स्ट",
+		"LetterByLetterSameTime": "सभी अक्षर एक साथ",
+		"LetterByLetterInTurn": "एक-एक अक्षर"
 	}
 }

@@ -1,15 +1,12 @@
 {
-    "0.4.12": {
+    "0.4.13": {
         "changes": {
             "en": {
                 "added": [
-                    "Added randomness for selected FishAudio models",
-                    "Added randomness for selected Piper voices"
+                    "Animation to alert text"
                 ],
                 "changed": [],
-                "fixed": [
-                    "Ort environment build error"
-                ],
+                "fixed": [],
                 "removed": []
             }
         }

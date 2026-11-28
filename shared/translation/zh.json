@@ -370,7 +370,9 @@
 		"horizontal_alignment": "水平对齐",
 		"vertical_alignment": "垂直对齐",
 		"text_preview": "这是预览！",
-		"name": "名称"
+		"name": "名称",
+		"animation": "动画",
+		"animation_variant": "动画变体"
 	},
 	"audio": {
 		"play": "播放",
@@ -762,5 +764,27 @@
 		"ChannelUserBanned": "频道用户被封禁",
 		"ChannelSubscription": "频道订阅",
 		"CommandAuctionAction": "命令拍卖动作"
+	},
+	"animation": {
+		"No": "无",
+		"Bounce": "弹跳",
+		"Pulse": "脉冲",
+		"Shake": "摇晃",
+		"Swing": "摆动",
+		"Wiggle": "扭动",
+		"Float": "漂浮",
+		"Jelly": "果冻",
+		"Flip": "翻转",
+		"Spin": "旋转",
+		"Blink": "闪烁",
+		"Glow": "发光",
+		"Rainbow": "彩虹",
+		"Heartbeat": "心跳",
+		"Tada": "惊喜"
+	},
+	"animation_variant": {
+		"AllText": "整段文本",
+		"LetterByLetterSameTime": "所有字母同时显示",
+		"LetterByLetterInTurn": "逐字母显示"
 	}
 }

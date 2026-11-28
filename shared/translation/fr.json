@@ -370,7 +370,9 @@
 		"horizontal_alignment": "Alignement horizontal",
 		"vertical_alignment": "Alignement vertical",
 		"text_preview": "Ceci est un aperçu !",
-		"name": "Nom"
+		"name": "Nom",
+		"animation": "Animation",
+		"animation_variant": "Variante d'animation"
 	},
 	"audio": {
 		"play": "Lire",
@@ -762,5 +764,27 @@
 		"ChannelUserBanned": "Utilisateur de la chaîne banni",
 		"ChannelSubscription": "Abonnement à la chaîne",
 		"CommandAuctionAction": "Action d'enchère de commande"
+	},
+	"animation": {
+		"No": "Aucune",
+		"Bounce": "Rebond",
+		"Pulse": "Pulsation",
+		"Shake": "Secousse",
+		"Swing": "Balancement",
+		"Wiggle": "Oscillation",
+		"Float": "Flottement",
+		"Jelly": "Gelée",
+		"Flip": "Retournement",
+		"Spin": "Rotation",
+		"Blink": "Clignotement",
+		"Glow": "Lueur",
+		"Rainbow": "Arc-en-ciel",
+		"Heartbeat": "Battement de cœur",
+		"Tada": "Tada"
+	},
+	"animation_variant": {
+		"AllText": "Texte entier",
+		"LetterByLetterSameTime": "Toutes les lettres en même temps",
+		"LetterByLetterInTurn": "Lettre par lettre"
 	}
 }

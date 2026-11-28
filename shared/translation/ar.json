@@ -370,7 +370,9 @@
 		"horizontal_alignment": "المحاذاة الأفقية",
 		"vertical_alignment": "المحاذاة العمودية",
 		"text_preview": "هذه معاينة!",
-		"name": "الاسم"
+		"name": "الاسم",
+		"animation": "الرسوم المتحركة",
+		"animation_variant": "نوع الرسوم المتحركة"
 	},
 	"audio": {
 		"play": "تشغيل",
@@ -762,5 +764,27 @@
 		"ChannelUserBanned": "تم حظر مستخدم القناة",
 		"ChannelSubscription": "اشتراك القناة",
 		"CommandAuctionAction": "إجراء مزاد الأمر"
+	},
+	"animation": {
+		"No": "بدون",
+		"Bounce": "ارتداد",
+		"Pulse": "نبض",
+		"Shake": "اهتزاز",
+		"Swing": "تأرجح",
+		"Wiggle": "تمايل",
+		"Float": "طفو",
+		"Jelly": "هلام",
+		"Flip": "قلب",
+		"Spin": "دوران",
+		"Blink": "وميض",
+		"Glow": "توهج",
+		"Rainbow": "قوس قزح",
+		"Heartbeat": "نبض القلب",
+		"Tada": "مفاجأة"
+	},
+	"animation_variant": {
+		"AllText": "النص بالكامل",
+		"LetterByLetterSameTime": "جميع الأحرف في وقت واحد",
+		"LetterByLetterInTurn": "الأحرف واحدًا تلو الآخر"
 	}
 }

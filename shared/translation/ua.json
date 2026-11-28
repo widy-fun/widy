@@ -370,7 +370,9 @@
 		"horizontal_alignment": "Горизонтальне вирівнювання",
 		"vertical_alignment": "Вертикальне вирівнювання",
 		"text_preview": "Це попередній перегляд!",
-		"name": "Назва"
+		"name": "Назва",
+		"animation": "Анімація",
+		"animation_variant": "Варіант анімації"
 	},
 	"audio": {
 		"play": "Відтворити",
@@ -762,5 +764,27 @@
 		"ChannelUserBanned": "Користувача каналу забанено",
 		"ChannelSubscription": "Підписка на канал",
 		"CommandAuctionAction": "Дія команди аукціону"
+	},
+	"animation": {
+		"No": "Немає",
+		"Bounce": "Підстрибування",
+		"Pulse": "Пульсація",
+		"Shake": "Тряска",
+		"Swing": "Погойдування",
+		"Wiggle": "Вертіння",
+		"Float": "Плавання",
+		"Jelly": "Желе",
+		"Flip": "Перевертання",
+		"Spin": "Обертання",
+		"Blink": "Блимання",
+		"Glow": "Світіння",
+		"Rainbow": "Веселка",
+		"Heartbeat": "Серцебиття",
+		"Tada": "Та-дам"
+	},
+	"animation_variant": {
+		"AllText": "Увесь текст",
+		"LetterByLetterSameTime": "Усі літери одночасно",
+		"LetterByLetterInTurn": "По одній літері"
 	}
 }
