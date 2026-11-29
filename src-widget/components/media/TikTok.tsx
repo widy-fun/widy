@@ -27,6 +27,10 @@ const TikTok = ({
 							});
 							break;
 						case 1:
+							tiktokRef.current?.contentWindow?.postMessage(
+								{ type: "unMute", value: null, "x-tiktok-player": true },
+								"*",
+							);
 							eventsService.send<MessageId>({
 								event: AppEvent.MediaPlaying,
 								data: messageId,
@@ -47,7 +51,7 @@ const TikTok = ({
 					break;
 				case "onPlayerReady":
 					tiktokRef.current?.contentWindow?.postMessage(
-						{ type: "unMute", value: 0, "x-tiktok-player": true },
+						{ type: "unMute", value: null, "x-tiktok-player": true },
 						"*",
 					);
 					tiktokRef.current?.contentWindow?.postMessage(
