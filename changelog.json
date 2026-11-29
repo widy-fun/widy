@@ -7,7 +7,117 @@
                 ],
                 "changed": [],
                 "fixed": [
-                    "Assistant action message card"
+                    "Assistant action message card",
+                    "TikTok media duration",
+                    "TikTok media unMute"
+                ],
+                "removed": []
+            },
+            "ua": {
+                "added": [
+                    "Анімація тексту сповіщення"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Картка повідомлення про дію помічника",
+                    "Тривалість медіа TikTok",
+                    "Увімкнення звуку медіа TikTok"
+                ],
+                "removed": []
+            },
+            "ru": {
+                "added": [
+                    "Анимация текста оповещения"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Карточка сообщения о действиях ассистента",
+                    "Длительность медиа TikTok",
+                    "Включение звука медиа TikTok"
+                ],
+                "removed": []
+            },
+            "es": {
+                "added": [
+                    "Animación del texto de alerta"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Tarjeta de mensaje de acción del asistente",
+                    "Duración del contenido multimedia de TikTok",
+                    "Activación del sonido del contenido multimedia de TikTok"
+                ],
+                "removed": []
+            },
+            "de": {
+                "added": [
+                    "Animation für Warntext"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Nachrichtenkarte für Assistentenaktionen",
+                    "Dauer von TikTok-Medien",
+                    "Tonaktivierung bei TikTok-Medien"
+                ],
+                "removed": []
+            },
+            "zh": {
+                "added": [
+                    "警报文本动画"
+                ],
+                "changed": [],
+                "fixed": [
+                    "助手操作消息卡片",
+                    "TikTok 媒体时长",
+                    "TikTok 媒体取消静音"
+                ],
+                "removed": []
+            },
+            "fr": {
+                "added": [
+                    "Animation du texte d'alerte"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Carte de message d'action de l'assistant",
+                    "Durée des médias TikTok",
+                    "Réactivation du son des médias TikTok"
+                ],
+                "removed": []
+            },
+            "hi": {
+                "added": [
+                    "अलर्ट टेक्स्ट में एनिमेशन"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Assistant action मैसेज कार्ड",
+                    "TikTok मीडिया की अवधि",
+                    "TikTok मीडिया का अनम्यूट"
+                ],
+                "removed": []
+            },
+            "ar": {
+                "added": [
+                    "إضافة حركة إلى نص التنبيه"
+                ],
+                "changed": [],
+                "fixed": [
+                    "بطاقة رسالة إجراء المساعد",
+                    "مدة وسائط TikTok",
+                    "إلغاء كتم صوت وسائط TikTok"
+                ],
+                "removed": []
+            },
+            "pt": {
+                "added": [
+                    "Animação no texto do alerta"
+                ],
+                "changed": [],
+                "fixed": [
+                    "Cartão de mensagem de ação do assistente",
+                    "Duração da mídia do TikTok",
+                    "Ativação de som da mídia do TikTok"
                 ],
                 "removed": []
             }

@@ -221,7 +221,9 @@ fn create_event(kind: &EventKind) -> Result<CliEvent> {
                     display_name: Some(mocked_name),
                     amount: rand::rng().random_range(100..=100000),
                     currency: Currency::EUR,
-                    message: Some("https://www.tiktok.com/@maesstr1k/video/7707255344304491806?is_from_webapp=1&sender_device=pc&web_id=7713383333899798024".to_string()),
+                    message: Some(
+                        "https://youtube.com/shorts/uVJH1JTx_TY?si=tr-26zJxST0Qpyma".to_string(),
+                    ),
                 },
             }),
             DonatePlatform::DonationAlerts => CliEvent::DonationAlertsDonation(DonationMessage {
