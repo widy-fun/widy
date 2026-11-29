@@ -6,7 +6,9 @@
                     "Animation to alert text"
                 ],
                 "changed": [],
-                "fixed": [],
+                "fixed": [
+                    "Assistant action message card"
+                ],
                 "removed": []
             }
         }

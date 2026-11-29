@@ -18317,7 +18317,7 @@ const U8 = ({ createdAt: n }) => {
     placeItems: "center",
     background: A8(e),
     minHeight: "100%"
-  }, children: q.jsx(Pc, { component: "img", src: R8(e), alt: "", sx: {
+  }, children: e && q.jsx(Pc, { component: "img", src: R8(e), alt: "", sx: {
     width: 30,
     height: 30,
     objectFit: "contain",
@@ -57482,7 +57482,10 @@ const GTe = ({
               });
               break;
             case 1:
-              i.send({
+              s.current?.contentWindow?.postMessage(
+                { type: "unMute", value: null, "x-tiktok-player": !0 },
+                "*"
+              ), i.send({
                 event: ce.MediaPlaying,
                 data: t
               });
@@ -57497,7 +57500,7 @@ const GTe = ({
           break;
         case "onPlayerReady":
           s.current?.contentWindow?.postMessage(
-            { type: "unMute", value: 0, "x-tiktok-player": !0 },
+            { type: "unMute", value: null, "x-tiktok-player": !0 },
             "*"
           ), s.current?.contentWindow?.postMessage(
             {

@@ -97,7 +97,7 @@ impl MediaService {
                     .map_err(|e| log_and_wrap_error("Get tiktok info", e))
                     .ok()?;
                 let view_count = tiktok_info.view_count.unwrap_or(0) as u64;
-                let duration = tiktok_info.duration.unwrap_or(0.0);
+                let duration = tiktok_info.duration.unwrap_or(0.0) * 1000.0;
                 let thumbnail_url = match tiktok_info.thumbnails.first() {
                     Some(t) => Some(t.clone()),
                     _ => None,
